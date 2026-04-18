@@ -1,0 +1,15 @@
+# datasets
+dl_image/data
+dl_video/data
+
+# models
+*.pth
+outputs/
+
+# cache
+__pycache__/
+*.pyc
+
+# env
+venv/
+.env
